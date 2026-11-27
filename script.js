@@ -5,9 +5,9 @@
 */
 const PROFILE = {
   email: "bruno110507@gmail.com",
-  github: "brunofzs",
-  linkedin: "",
-  instagram: "@_brunofzs"
+  github: "https://github.com/brunofzs",
+  linkedin: "https://www.linkedin.com/in/bruno-santos-357b58441/",
+  instagram: "https://www.instagram.com/_brunofzs"
 };
 
 const root = document.documentElement;
