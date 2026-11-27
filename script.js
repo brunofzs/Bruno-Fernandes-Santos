@@ -4,10 +4,10 @@
   Exemplo: github: "https://github.com/seuusuario"
 */
 const PROFILE = {
-  email: "",
-  github: "",
+  email: "bruno110507@gmail.com",
+  github: "brunofzs",
   linkedin: "",
-  instagram: ""
+  instagram: "@_brunofzs"
 };
 
 const root = document.documentElement;
